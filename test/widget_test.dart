@@ -26,8 +26,10 @@ void main() {
       ),
     );
 
-    // Verify that the home screen loads and shows the RouteWise title.
+    // Verify that the home screen loads and shows the Way to Go branding.
     expect(find.byType(Scaffold), findsOneWidget);
-    expect(find.text('RouteWise'), findsOneWidget);
+    expect(find.bySemanticsLabel('Way to Go'), findsOneWidget);
+    final materialApp = tester.widget<MaterialApp>(find.byType(MaterialApp));
+    expect(materialApp.title, 'Way to Go');
   });
 }

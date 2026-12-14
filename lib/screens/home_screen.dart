@@ -294,6 +294,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
           isDark ? 'assets/logo/logo_wordmark_dark.png' : 'assets/logo/logo_wordmark.png',
           height: 26,
           fit: BoxFit.contain,
+          semanticLabel: 'Way to Go',
         ),
         actions: [
           // Theme Toggle

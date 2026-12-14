@@ -29,7 +29,7 @@ class RouteWiseApp extends StatelessWidget {
     return Consumer<RouteProvider>(
       builder: (context, provider, child) {
         return MaterialApp(
-          title: 'RouteWise',
+          title: 'Way to Go',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.lightTheme,
           darkTheme: AppTheme.darkTheme,

@@ -1,11 +1,11 @@
 {
-    "name": "routewise",
-    "short_name": "routewise",
+    "name": "Way to Go",
+    "short_name": "Way to Go",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F8FAFC",
     "theme_color": "#6366F1",
-    "description": "A new Flutter project.",
+    "description": "Way to Go - A smart route optimization and navigation helper application.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
